@@ -1,0 +1,55 @@
+{
+  "reports": 30313,
+  "body": 632976,
+  "candidates": 160532,
+  "distribution": {
+    "(0, 0)": 109246,
+    "(0, 1)": 27148,
+    "(1, 0)": 14816,
+    "(1, 1)": 9322
+  },
+  "usage": {
+    "audit": {
+      "calls": 604,
+      "rows": 10468,
+      "input": 12433319,
+      "cached_input": 9874688,
+      "output": 138625
+    },
+    "fix": {
+      "calls": 330,
+      "rows": 4911,
+      "input": 6776028,
+      "cached_input": 5438336,
+      "output": 66162
+    },
+    "main": {
+      "calls": 1570,
+      "rows": 156979,
+      "input": 39779862,
+      "cached_input": 25867648,
+      "output": 1944183
+    },
+    "one1588092": {
+      "calls": 1,
+      "rows": 1,
+      "input": 19753,
+      "cached_input": 16640,
+      "output": 31
+    },
+    "one809089": {
+      "calls": 1,
+      "rows": 1,
+      "input": 19633,
+      "cached_input": 16640,
+      "output": 31
+    },
+    "one1111729": {
+      "calls": 1,
+      "rows": 1,
+      "input": 19630,
+      "cached_input": 16640,
+      "output": 31
+    }
+  }
+}

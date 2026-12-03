@@ -1,0 +1,1 @@
+claude-opus-5-5 (Claude Code subagent 'snl-labeler', tools: Read and Write only, one 200-sentence file per agent), labels v2 with the 11/30 order rule, 2026-12-01

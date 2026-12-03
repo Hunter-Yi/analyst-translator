@@ -1,0 +1,57 @@
+pattern,category,needs_neg,note
+다소,degree,1,다소 아쉬운/부진
+소폭,degree,1,소폭 하회
+약간,degree,1,
+조금,degree,1,
+일부,degree,1,일부 부진
+상대 적,degree,1,상대적으로 부진
+미미,degree,1,
+일시 적,temporary,1,일시적 이익 감소
+단기 적,temporary,1,단기적 부진
+단기,temporary,1,단기 실적 부진
+당분간,temporary,1,
+잠시,temporary,1,잠시 쉬어가도
+잠깐,temporary,1,
+일회 성,temporary,1,일회성 비용
+한시 적,temporary,1,
+아쉽,soft_eval,0,아쉬운 실적
+쉬 어 가,soft_eval,0,쉬어가는 구간
+숨고르기,soft_eval,0,
+숨 을 고르,soft_eval,0,
+눈높이 조정,soft_eval,0,
+눈높이 를 낮추,soft_eval,0,
+눈높이 하향,soft_eval,0,
+더디,soft_eval,0,더딘 회복
+이연,soft_eval,0,수주 이연
+지연,soft_eval,0,
+속도 조절,soft_eval,0,
+기대 에 못 미치,soft_eval,0,
+기대 에 미치 지 못,soft_eval,0,
+기대 에 다소,soft_eval,0,
+녹 록 하 지 않,soft_eval,0,녹록지 않은
+쉽 지 않,soft_eval,0,
+만만 하 지 않,soft_eval,0,
+우호 적 이 지 않,soft_eval,0,
+보수 적 접근,soft_eval,0,
+보수 적 관점,soft_eval,0,
+보수 적 으로 접근,soft_eval,0,
+공백기,soft_eval,0,실적 공백기
+조정 국면,soft_eval,0,
+모멘텀 부재,soft_eval,0,
+불구하,concession,1,부진에도 불구하고
+그럼에도,concession,1,
+길 게 보,concession,1,길게 보면 기회
+길 ᆫ 호흡,concession,1,긴 호흡
+중장기,concession,1,중장기 관점
+장기 적 관점,concession,1,
+방향성,concession,1,방향성은 유효
+과도,concession,1,우려는 과도
+오히려,concession,1,
+매수 기회,concession,1,조정은 매수 기회
+저 점 매수,concession,1,
+바닥,concession,1,바닥 통과
+감내,concession,1,
+부담,burden,1,비용 부담
+제한 적,burden,1,제한적인 상승
+불가피하,burden,1,불가피한 하향
+불가피,burden,1,

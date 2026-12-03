@@ -1,0 +1,42 @@
+# environments, OS, caches
+.venv*/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.lock
+*.log
+*.tmp
+
+# data: raw sources and large or licensed outputs stay out (shared separately)
+data/*
+!data/dict/
+!data/labels/
+data/labels/web_raw/
+!data/llm/
+!data/label_adjudication.csv
+!data/label_key.parquet
+!data/label_gold.parquet
+!data/label_gold_v3.parquet
+!data/llm_measures.parquet
+!data/nb_measures.parquet
+!data/text_measures.parquet
+!data/tone.parquet
+!data/report_text_info.parquet
+
+# GPT labeling runs: keep scripts, guides and final labels, drop per-batch files and report text
+llm_handoff/*/batches/
+llm_handoff/main_buy_kept_full_luna/sentences.parquet
+llm_handoff/main_buy_kept_full_luna/queue.parquet
+llm_handoff/main_buy_kept_full_luna/candidate_labels.parquet
+llm_handoff/main_buy_kept_full_luna/batch_usage.csv
+llm_handoff/main_buy_kept_positive_recheck/
+
+# public repo: files with broker-report sentences or team details are shared separately
+docs/*.pdf
+data/labels/
+_deprecated/label_sheet.xlsx
+llm_handoff/input/
+llm_handoff/_deprecated/gold300_input.csv
+llm_handoff/main_buy_kept_full_luna/pilots.parquet
+llm_handoff/main_buy_kept_pilot_*/pilot_labels.csv
+llm_handoff/main_buy_kept_pilot_*/review_history.csv

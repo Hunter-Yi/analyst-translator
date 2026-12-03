@@ -1,0 +1,1 @@
+claude-opus-5-5 (Claude Code subagent 'snl-labeler', tools: Read and Write only, one 200-sentence file per agent), labels v3 (12/1 definition: fundamental bad news + weakening device), 2026-12-01

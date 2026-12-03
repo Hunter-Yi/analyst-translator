@@ -1,0 +1,44 @@
+pattern,type
+감소,anchor
+하락,anchor
+하회,anchor
+부진,anchor
+둔화,anchor
+악화,anchor
+적자,anchor
+축소,anchor
+하향,anchor
+감익,anchor
+역성장,anchor
+손실,anchor
+약세,anchor
+위축,anchor
+우려,anchor
+리스크,anchor
+차질,anchor
+미달,anchor
+훼손,anchor
+낮추,anchor
+줄 어 들,anchor
+감산,anchor
+부재,anchor
+비용,anchor
+쇼크,blunt
+어닝쇼크,blunt
+급감,blunt
+급락,blunt
+적자 전환,blunt
+대폭 하회,blunt
+크 게 하회,blunt
+큰 폭 하회,blunt
+큰 폭 의 감소,blunt
+실망,blunt
+충격,blunt
+어닝 미스,blunt
+최악,blunt
+가능성,uncertain
+불확실,uncertain
+변동성,uncertain
+예단,uncertain
+가시성,uncertain
+변수,uncertain
